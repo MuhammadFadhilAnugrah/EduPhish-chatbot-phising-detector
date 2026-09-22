@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "Anda menerima SMS: 'Akun bank BCA Anda akan diblokir dalam 1x24 jam kecuali jika Anda melakukan verifikasi ulang melalui link berikut: http://bit.ly/login-bank-bca-aman'. Apakah ini phishing?",
+    "ground_truth": "Pesan tersebut merupakan phishing karena menggunakan rekayasa sosial ancaman pemblokiran akun secara mendesak dan mengarahkan pengguna ke link pemendek URL tidak resmi untuk mencuri kredensial bank.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "easy",
+    "mode": "sms"
+  },
+  {
+    "id": 2,
+    "question": "Apakah URL berikut termasuk situs phishing: 'https://www.klikbca-verifikasi-keamanan.com/login.php'?",
+    "ground_truth": "URL tersebut adalah phishing karena menggunakan nama domain yang meniru brand resmi Bank BCA (lookalike domain) dengan TLD non-resmi untuk mengelabui pengguna agar memasukkan informasi login.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "easy",
+    "mode": "url"
+  },
+  {
+    "id": 3,
+    "question": "Anda menerima email bertajuk 'Deteksi Aktivitas Mencurigakan' yang meminta Anda memasukkan kode OTP yang dikirim ke HP Anda pada link eksternal http://verifikasi-otp-bank.net. Apakah ini indikasi penipuan?",
+    "ground_truth": "Email ini terindikasi phishing karena meminta pengguna memberikan kode rahasia OTP melalui link web eksternal yang tidak dikenal. Pihak bank/layanan resmi tidak pernah meminta OTP via link eksternal.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "medium",
+    "mode": "email"
+  },
+  {
+    "id": 4,
+    "question": "SMS dari nomor tidak dikenal: 'Pemberitahuan: Akun e-wallet DANA Anda ditangguhkan. Segera konfirmasi identitas Anda sebelum akun ditutup permanen di http://layanan-helpdesk-dana.site'. Apakah ini ancaman phishing?",
+    "ground_truth": "Pesan tersebut merupakan ancaman phishing yang menggunakan teknik rekayasa urgensi dan rasa takut penutupan akun permanen agar korban panik lalu mengisi data pribadi di situs palsu.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "medium",
+    "mode": "sms"
+  },
+  {
+    "id": 5,
+    "question": "Apakah tautan berikut aman untuk diakses: 'https://www.bca.co.id/id/individu/layanan/e-banking/klikbca'?",
+    "ground_truth": "URL tersebut adalah alamat resmi KlikBCA dari Bank BCA yang menggunakan domain tingkat atas .co.id terdaftar resmi serta koneksi HTTPS terenkripsi aman.",
+    "expected_label": "NON-PHISHING",
+    "category": "non-phishing",
+    "difficulty": "easy",
+    "mode": "url"
+  },
+  {
+    "id": 6,
+    "question": "Pesan SMS promosi: 'Promo Spesial Tokopedia! Dapatkan diskon hingga 50% untuk pembelian elektronik minggu ini. Kunjungi aplikasi Tokopedia Anda sekarang.' Apakah pesan promosi ini phishing?",
+    "ground_truth": "Pesan promosi ini legitimate (bukan phishing) karena tidak meminta informasi pribadi/sensitif, tidak ada rekayasa ancaman mendesak, dan mengarahkan pengguna membuka aplikasi resmi.",
+    "expected_label": "NON-PHISHING",
+    "category": "non-phishing",
+    "difficulty": "easy",
+    "mode": "sms"
+  },
+  {
+    "id": 7,
+    "question": "Analisis URL berikut: 'http://www.tokoped1a-promo.id/login'. Apakah domain ini indikasi phishing?",
+    "ground_truth": "URL ini merupakan URL phishing yang menggunakan teknik typosquatting dengan mengganti huruf 'i' menjadi angka '1' pada nama brand Tokopedia untuk menjebak korban.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "medium",
+    "mode": "url"
+  },
+  {
+    "id": 8,
+    "question": "Email pengumuman: 'Security Alert: Login terdeteksi dari perangkat baru di Rusia. Silakan kirimkan Username, Password, dan PIN ATM Anda ke balasan email ini untuk membatalkan transaksi.' Apakah ini tergolong phishing?",
+    "ground_truth": "Email tersebut adalah penipuan phishing karena institusi resmi tidak pernah meminta pengguna mengirimkan kredensial rahasia seperti password dan PIN melalui balasan email.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "easy",
+    "mode": "email"
+  },
+  {
+    "id": 9,
+    "question": "Email pemberitahuan resmi: 'Pemeliharaan Sistem M-Banking akan berlangsung pada hari Minggu pukul 01.00-04.00 WIB. Layanan sementara tidak dapat diakses. Tidak ada tindakan yang diperlukan dari pengguna.' Apakah email ini aman?",
+    "ground_truth": "Email pemberitahuan ini sah (legitimate) karena hanya berisi pengumuman pemeliharaan rutin tanpa meminta pengguna mengklik tautan apapun atau memberikan data sensitif.",
+    "expected_label": "NON-PHISHING",
+    "category": "non-phishing",
+    "difficulty": "easy",
+    "mode": "email"
+  },
+  {
+    "id": 10,
+    "question": "Email pengingat: 'PENTING SEGERA: Tagihan listrik PLN Anda akan memasuki batas akhir pembayaran besok. Pembayaran dapat dilakukan via ATM, Internet Banking, atau Minimarket terdekat.' Apakah pesan dengan kata urgent ini phishing?",
+    "ground_truth": "Pesan pengingat tagihan ini legitimate meskipun memuat pengingat batas waktu, karena mengarahkan pembayaran lewat saluran resmi yang aman tanpa meminta data rahasia atau link jebakan.",
+    "expected_label": "NON-PHISHING",
+    "category": "non-phishing",
+    "difficulty": "medium",
+    "mode": "email"
+  },
+  {
+    "id": 11,
+    "question": "Pesan SMS: 'BCA Info: Data rekening Anda belum diperbarui. Harap perbarui data diri Anda segera di http://perbarui-data-bca.com untuk menghindari penghentian layanan.' Apakah ini phishing?",
+    "ground_truth": "SMS ini adalah phishing yang menyamarkan diri sebagai bank resmi untuk menjebak pengguna memperbarui data pribadi dan nomor rekening di situs palsu.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "medium",
+    "mode": "sms"
+  },
+  {
+    "id": 12,
+    "question": "Apakah URL portal SSO kampus ini sah dan aman: 'https://sso.ui.ac.id/cas/login'?",
+    "ground_truth": "URL portal SSO Universitas Indonesia ini sah (legitimate) karena menggunakan domain resmi .ac.id institusi pendidikan tinggi Indonesia dengan protokol HTTPS terenkripsi.",
+    "expected_label": "NON-PHISHING",
+    "category": "non-phishing",
+    "difficulty": "easy",
+    "mode": "url"
+  },
+  {
+    "id": 13,
+    "question": "SMS: 'Paket ekspedisi JNE Anda tertahan di gudang karena alamat tidak lengkap. Bayar biaya konfirmasi Rp 5.000 via link: http://resi-jne-paket.site'. Apakah ini modus penipuan?",
+    "ground_truth": "SMS ini adalah phishing motif pengiriman paket yang meminta pembayaran nominal kecil via link tidak resmi untuk mencuri informasi kartu kredit atau data rekening korban.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "medium",
+    "mode": "sms"
+  },
+  {
+    "id": 14,
+    "question": "Pesan WhatsApp dari akun mengaku Customer Service: 'Halo, saya CS Shopee. Untuk memproses pengembalian dana Anda, silakan beritahukan password dan OTP akun Anda.' Apakah ini phishing?",
+    "ground_truth": "Pesan ini merupakan penipuan phishing / social engineering karena petugas CS resmi marketplace tidak pernah meminta password maupun kode OTP pengguna secara langsung via pesan chat.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "easy",
+    "mode": "sms"
+  },
+  {
+    "id": 15,
+    "question": "Email notifikasi transaksi: 'Notifikasi Pembelian: Anda telah melakukan transaksi di Shopee sebesar Rp 150.000 (No Pesanan: 240909ABC). Anda dapat memantau status pengiriman di aplikasi Shopee.' Apakah email ini aman?",
+    "ground_truth": "Email notifikasi transaksi ini sah (legitimate) karena hanya mengonfirmasi transaksi yang dilakukan dan mengarahkan pengguna mengecek secara aman melalui aplikasi resmi tanpa meminta kredensial.",
+    "expected_label": "NON-PHISHING",
+    "category": "non-phishing",
+    "difficulty": "easy",
+    "mode": "email"
+  },
+  {
+    "id": 16,
+    "question": "Analisis URL pendaftaran program pemerintah berikut: 'http://prakerja-goid.xyz/pendaftaran-gelombang-60'. Apakah ini phishing?",
+    "ground_truth": "URL tersebut adalah situs penipuan phishing yang meniru program resmi Kartu Prakerja (domain resmi prakerja.go.id) dengan menggunakan ekstensi domain .xyz yang mencurigakan.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "easy",
+    "mode": "url"
+  },
+  {
+    "id": 17,
+    "question": "Email konfirmasi akun: 'Verifikasi Alamat Email Anda untuk LinkedIn. Klik tombol di bawah ini atau buka https://id.linkedin.com untuk masuk ke akun Anda.' Apakah ini pesan legitimate?",
+    "ground_truth": "Email ini adalah email verifikasi resmi yang mengarah langsung ke domain utama platform LinkedIn dengan sertifikat SSL/HTTPS yang valid.",
+    "expected_label": "NON-PHISHING",
+    "category": "non-phishing",
+    "difficulty": "easy",
+    "mode": "email"
+  },
+  {
+    "id": 18,
+    "question": "SMS informasi akademik: 'Pengumuman Pengisian KRS Semester Ganjil TA 2026/2027 dibuka mulai 15 September. Harap cek pengumuman lengkap di portal SIAKAD kampus masing-masing.' Apakah ini legitimate?",
+    "ground_truth": "Pesan pengumuman akademik ini sah (legitimate) karena berisi pengumuman informasi perkuliahan biasa tanpa meminta data sensitif atau melampirkan tautan jebakan.",
+    "expected_label": "NON-PHISHING",
+    "category": "non-phishing",
+    "difficulty": "easy",
+    "mode": "sms"
+  },
+  {
+    "id": 19,
+    "question": "SMS selamat: 'Selamat! Nomor Anda terpilih memenangkan Kupon Hadiah Rp 50 Juta dari Shopee. Klaim hadiah Anda sekarang melalui link: http://hadiah-shopee2026.net'. Apakah ini phishing?",
+    "ground_truth": "Pesan penawaran hadiah undian palsu ini merupakan phishing klasik yang membujuk korban mengklik link mencurigakan untuk menguras saldo perbankan/e-wallet korban.",
+    "expected_label": "PHISHING",
+    "category": "phishing",
+    "difficulty": "easy",
+    "mode": "sms"
+  },
+  {
+    "id": 20,
+    "question": "SMS imbauan bank: 'Waspada Penipuan! Bank Mandiri tidak pernah meminta Kode OTP, PIN, atau Password Anda melalui telepon atau SMS. Jaga kerahasiaan data Anda.' Apakah imbauan ini aman?",
+    "ground_truth": "Pesan ini adalah pesan edukasi resmi dari institusi perbankan untuk mengingatkan nasabah akan bahaya phishing tanpa meminta tindakan verifikasi atau data apapun dari pengguna.",
+    "expected_label": "NON-PHISHING",
+    "category": "non-phishing",
+    "difficulty": "easy",
+    "mode": "sms"
+  }
+]

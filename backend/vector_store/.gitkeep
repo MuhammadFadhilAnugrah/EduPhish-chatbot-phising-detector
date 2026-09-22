@@ -1,0 +1,4 @@
+# Direktori ini berisi artefak FAISS (output dari build_index.py)
+# File yang akan dihasilkan:
+# - index.faiss (vektor embedding)
+# - index.pkl (metadata dokumen)

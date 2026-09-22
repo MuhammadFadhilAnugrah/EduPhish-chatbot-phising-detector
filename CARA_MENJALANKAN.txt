@@ -1,0 +1,60 @@
+====================================================================
+               🛡️ EDUPHISH - CARA MENJALANKAN PROYEK 🛡️
+====================================================================
+
+Ikuti panduan langkah demi langkah di bawah ini untuk menjalankan 
+aplikasi EduPhish (Backend & Frontend) di sistem Windows:
+
+--------------------------------------------------------------------
+Langkah 1: Jalankan API Server Backend (FastAPI)
+--------------------------------------------------------------------
+1. Buka PowerShell atau Command Prompt baru.
+2. Masuk ke direktori backend proyek:
+   cd "d:\KAMPUS\TA - Skripsi\Project-TA\backend"
+
+3. Aktifkan Virtual Environment (venv):
+   - Jika menggunakan PowerShell:
+     .\venv\Scripts\Activate.ps1
+   - Jika menggunakan Command Prompt (CMD) biasa:
+     .\venv\Scripts\activate.bat
+
+4. Jalankan API Server:
+   uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+5. Biarkan terminal ini tetap terbuka dan berjalan (Uvicorn running).
+
+--------------------------------------------------------------------
+Langkah 2: Jalankan Web Interface (Frontend React + Vite)
+--------------------------------------------------------------------
+1. Buka TERMINAL BARU (jangan tutup terminal backend).
+2. Masuk ke direktori frontend proyek:
+   cd "d:\KAMPUS\TA - Skripsi\Project-TA\frontend"
+
+3. Jalankan server pembangunan frontend:
+   npm run dev
+
+4. Biarkan terminal ini tetap terbuka dan berjalan.
+
+--------------------------------------------------------------------
+Langkah 3: Akses Melalui Web Browser
+--------------------------------------------------------------------
+1. Buka web browser Anda (Google Chrome, Microsoft Edge, dll.).
+2. Akses alamat web berikut:
+   http://localhost:5173/
+
+3. Anda sudah dapat menguji analisis phishing pada tab EMAIL, SMS, 
+   maupun URL secara langsung!
+
+--------------------------------------------------------------------
+Langkah Tambahan: Membangun Ulang Vektor Database FAISS (Jika Perlu)
+--------------------------------------------------------------------
+Apabila Anda memperbarui, menambah, atau mengubah dataset mentah 
+di dalam folder "backend/data/raw/", lakukan langkah ini:
+
+1. Buka terminal backend (pastikan virtual environment venv aktif).
+2. Jalankan perintah berikut untuk mengindeks ulang data ke FAISS:
+   python scripts/build_index.py
+
+3. Setelah muncul pesan "INDEXING SELESAI!", database vektor 
+   Anda berhasil diperbarui dan siap digunakan.
+====================================================================

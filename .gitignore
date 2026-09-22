@@ -1,0 +1,60 @@
+# ===========================
+# Python
+# ===========================
+backend/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ===========================
+# Node.js
+# ===========================
+frontend/node_modules/
+frontend/dist/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+!.env.example
+
+# ===========================
+# FAISS Index (file besar, jangan masuk git)
+# ===========================
+backend/vector_store/*.faiss
+backend/vector_store/*.pkl
+
+# ===========================
+# IDE & Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===========================
+# OS Generated
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Evaluation Results
+# ===========================
+evaluation/eval_results/*.json
+evaluation/eval_results/*.csv
+
+# ===========================
+# Logs
+# ===========================
+*.log
+
+# ===========================
+# Misc
+# ===========================
+backend/requirements.lock

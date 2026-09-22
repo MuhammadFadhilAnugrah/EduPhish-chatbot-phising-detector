@@ -1,0 +1,30 @@
+# === Web Framework ===
+fastapi                      # Framework API backend utama
+uvicorn[standard]            # ASGI server untuk menjalankan FastAPI
+
+# === RAG Orchestration (LangChain) ===
+langchain                    # Framework orkestrasi LLM & RAG
+langchain-community          # Integrasi komunitas (FAISS loader, dll.)
+langchain-huggingface        # Integrasi HuggingFace embeddings untuk LangChain
+langchain-groq               # Integrasi Groq API untuk LangChain
+
+# === Vector Database ===
+faiss-cpu                    # FAISS library (versi CPU) untuk similarity search
+
+# === Embedding Model ===
+sentence-transformers        # Library untuk load model 'paraphrase-multilingual-mpnet-base-v2'
+
+# === Data Processing ===
+pandas                       # Membaca & memproses dataset CSV
+pypdf                        # Membaca & mengekstrak teks dari file PDF
+
+# === Configuration ===
+python-dotenv                # Load variabel dari file .env
+
+# === Utilities ===
+pydantic                     # Validasi data (sudah termasuk di FastAPI, tapi eksplisit)
+python-multipart             # Untuk handle form data di FastAPI
+
+# === Evaluation (RAGAS) ===
+ragas==0.2.2
+datasets==2.19.0
